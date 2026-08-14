@@ -1,0 +1,25 @@
+SHORT DESCRIPTION FOR GITHUB REPOSITORY:
+
+Ransomware Simulator & Defense Tool - An interactive Windows application demonstrating cybersecurity concepts including matrix-based file encryption, backup strategies, and incident response procedures. Features three core workflows: backup creation (Defense), ransomware attack simulation (Red Team), and incident response recovery (Blue Team). Built with Python, customtkinter, and NumPy. Educational tool for teaching cybersecurity principles.
+
+---
+
+REPOSITORY TAGS:
+cybersecurity, ransomware, education, security-tools, incident-response, backup-recovery, encryption, python, gui, windows
+
+---
+
+TOPICS:
+- Cybersecurity
+- Educational
+- Ransomware Simulation
+- Incident Response
+- Backup & Recovery
+- Python
+- GUI Application
+- Security Awareness
+
+---
+
+REPOSITORY HEADLINE:
+Educational ransomware simulator with backup & incident response workflows
